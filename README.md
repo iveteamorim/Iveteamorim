@@ -6,6 +6,8 @@ I build and ship software from problem framing and system design through impleme
 
 ## Open Source
 
+**Xinity AI** — Implemented SLSA Build Level 3 provenance for releases using reusable GitHub Actions workflows, Sigstore, and Cosign, preserving existing signing compatibility for release artifacts and container images. [PR #143](https://github.com/xinity-ai/xinity-ai/pull/143) · **Merged**
+
 **GENesis-AGI** — Built the repository's first property-based testing suite, identifying three real defects in production code. [PR #3246](https://github.com/WingedGuardian/GENesis-AGI/pull/3246) · **Merged**
 
 **GD4AI / Obsidian LLM Wiki** — Upgraded the AI SDK integration to v7, adapting reasoning/result handling and provider compatibility while preserving existing behavior and passing regression checks. [PR #786](https://github.com/GD4AI/obsidian-llm-wiki/pull/786) · **Merged**
