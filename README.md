@@ -4,6 +4,10 @@ I build AI systems and full-stack products. My open-source work focuses on testi
 
 Based in Spain and available immediately for remote full-time and part-time work. [LinkedIn](https://www.linkedin.com/in/ivete-de-amorim-ai/)
 
+## Selected engineering work
+
+- [Pydantic AI #16161](https://github.com/pydantic/pydantic-ai/issues/16161) — Reported a race condition in conversation branch restoration and reproduced it deterministically with the in-memory and SQLite backends.
+
 ## Merged open-source contributions
 
 | Project | Contribution |
