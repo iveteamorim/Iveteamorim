@@ -6,6 +6,7 @@ Based in Spain and available immediately for remote full-time and part-time work
 
 ## Selected engineering work
 
+- **Agent session compaction · OpenAI Agents SDK for JavaScript** — Reported and reproduced an issue where retained user messages were omitted from the next API request. [Issue #2851](https://github.com/openai/openai-agents-js/issues/2851) · [Merged change #2855](https://github.com/openai/openai-agents-js/pull/2855)
 - [Pydantic AI #16161](https://github.com/pydantic/pydantic-ai/issues/16161) — Reported a race condition in conversation branch restoration and reproduced it deterministically with the in-memory and SQLite backends.
 
 ## Merged open-source contributions
