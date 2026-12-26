@@ -7,12 +7,14 @@ Based in Spain and available immediately for remote full-time and part-time work
 ## Selected engineering work
 
 - **Agent session compaction · OpenAI Agents SDK for JavaScript** — Reported and reproduced an issue where retained user messages were omitted from the next API request. [Issue #2851](https://github.com/openai/openai-agents-js/issues/2851) · [Merged change #2855](https://github.com/openai/openai-agents-js/pull/2855)
-- [Pydantic AI #16161](https://github.com/pydantic/pydantic-ai/issues/16161) — Reported a race condition in conversation branch restoration and reproduced it deterministically with the in-memory and SQLite backends.
+- [Pydantic AI #16161](https://github.com/pydantic/pydantic-ai/issues/16161) — Reported a race condition in conversation branch restoration and reproduced it deterministically with the in-memory and SQLite backends. [Merged change #16190](https://github.com/pydantic/pydantic-ai/pull/16190)
 
-## Merged open-source contributions
+## Open-source contributions & upstream fixes
 
 | Project | Contribution |
 | --- | --- |
+| **[OpenAI Agents SDK](https://github.com/openai/openai-agents-js/pull/2855)** | Reported and reproduced an agent session compaction bug. Upstream fix merged with public acknowledgment from the maintainer. |
+| **[Pydantic AI](https://github.com/pydantic/pydantic-ai/pull/16190)** | Identified and reproduced a conversation-store race condition. Upstream fix merged with public acknowledgment. |
 | [GENesis-AGI](https://github.com/WingedGuardian/GENesis-AGI/pull/3246) | Added property-based tests for agent hook output. |
 | [MEX](https://github.com/mex-memory/mex/pull/239) | Fixed code-graph retrieval so matched nodes are preserved when source content exceeds the output budget. |
 | [Unlimited-Context-LLM](https://github.com/AetherAi4/Unlimited-Context-LLM/pull/83) | Added LM Studio backend support using the existing OpenAI-compatible streaming transport, with offline HTTP coverage. |
