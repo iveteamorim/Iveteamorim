@@ -4,6 +4,19 @@ I build AI systems and full-stack products. My open-source work focuses on testi
 
 Based in Spain and available immediately for remote full-time and part-time work. [LinkedIn](https://www.linkedin.com/in/ivete-de-amorim-ai/)
 
+## Technical Consulting
+
+Available for paid consulting and fixed-scope engagements in:
+
+- AI agent reliability and context engineering
+- LLM infrastructure and integration
+- Bug reproduction and regression testing
+- Technical architecture reviews
+
+Remote, worldwide · Async-first collaboration
+
+For consulting inquiries, please contact me by email.
+
 ## Selected engineering work
 
 - **Agent session compaction · OpenAI Agents SDK for JavaScript** — Reported and reproduced an issue where retained user messages were omitted from the next API request. [Issue #2851](https://github.com/openai/openai-agents-js/issues/2851) · [Merged change #2855](https://github.com/openai/openai-agents-js/pull/2855)
