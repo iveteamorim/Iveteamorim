@@ -2,7 +2,7 @@
 
 I build AI systems and full-stack products. My open-source work focuses on testing agent behavior, making retrieval reliable under output constraints, and integrating LLM backends.
 
-Based in Spain and available immediately for remote full-time and part-time work. [LinkedIn](https://www.linkedin.com/in/ivete-de-amorim-ai/)
+Based in Spain. [LinkedIn](https://www.linkedin.com/in/ivete-de-amorim-ai/)
 
 ## Technical Consulting
 
